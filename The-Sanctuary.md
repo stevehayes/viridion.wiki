@@ -64,5 +64,5 @@ What is known of the sanctuary, is that there are various races in in the commun
 
 
 ## The Gateway: 
-Because the Sanctuary is an anchor for the planes, it can connect between all planes of known existence. Deep in the catacombs of the Great Temple, is a chamber that holds, the Gateway. The Gateway is a large circular, marble room, with one massive archway and in the center is a large floating crystal orb. One uses the orb to view which plane they seek, and a portal to that plane is projected into the archway. On these separate planes exist an exact replica of the chamber found in the Sanctuary, that cane used in the same fashion to travel between planes.Bud%13vo
+Because the Sanctuary is an anchor for the planes, it can connect between all planes of known existence. Deep in the catacombs of the Great Temple, is a chamber that holds, the Gateway. The Gateway is a large circular, marble room, with one massive archway and in the center is a large floating crystal orb. One uses the orb to view which plane they seek, and a portal to that plane is projected into the archway. On these separate planes exist an exact replica of the chamber found in the Sanctuary, that cane used in the same fashion to travel between planes.
 
