@@ -1,0 +1,1 @@
+This page will have rough depictions of the main capital towns and the major world map to date.
