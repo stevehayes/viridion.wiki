@@ -13,3 +13,15 @@ Sector 2: Rosendahl, Elesee
 Sector 3: Jorildyn, Darrus  
 Sector 4: Ironblood, Binwin  
 Sector 5: Wespic, Leanna  
+
+Notable Members of the Court  
+Lord Elmorn(Uncle)  
+Age 50  
+Lord Elmorn is the younger brother of Alabaster, a kind and gentle man who cares for his family very much. He never married, but has taken many concubines. Since the beginning of the war, Elmorn became like a 2nd father to the Prince and Princesses, and a dear friend to the Queen. Although, since the king enacted the draft 5 years prior to the end of the war, Elmorn decided to join the effort and join the ranks of the army.
+During his time at war, in the final bloody years, Elmorn survived many encounters. But 3 years into his service, Elmorn’s squadron suffered heavy casualties, and he escaped with his life, but at the cost of his left arm. Elmorn continued his stead as a commander in the Royal Army, and is now traveling home with the rest of the army.  
+
+Master Gordirane Sphix  
+Age - near 400  
+Dwarf  
+Gordirane is the royal professor and master of studies for the royal family. All those born into the royal family for the last 400 years, are practically raised first by their parents, then by Gordirane. A loveable old Dwarf, he teaches all manner of studies. Being the teacher to so many of the royal family, Gordirane is like a counselor and a go to man for advice and words of wisdom. Although he is often overlooked for his opinion, in the place of new advisors. Every ruler has looked to him for counsel.He has held his position for the last 4 generations of the royal family. A man of many words, lengthy words, in his old age he is prone to tangents and lectures that will deviate from their original topic easily. He holds a position at the Mages Guild as a professor and High Mage, training the lower adepts and Apprentices in the ways of Magic and Sorcery.  
+
