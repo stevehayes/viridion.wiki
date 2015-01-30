@@ -3,7 +3,7 @@
 This document will outline the political, religious, social and historical aspects of the sanctuary.
 
 
-The Sanctuary is located far east of Kleph Stone, deep in isolated caverns in the **Malktor mountain** range, that separates the **Yulan** peninsula. The society has supposedly lasted for thousands of years. Shrouded in secrecy to outsiders, the Sanctuary is ruled by the **Council of Elders**, that is the voice of the society to outsiders and the religious and societal rulers. M2C…
+The Sanctuary is located far east of Kleph Stone, deep in isolated caverns in the **Malktor mountain** range, that separates the **Yulan** peninsula. The society has supposedly lasted for thousands of years. Shrouded in secrecy to outsiders, the Sanctuary is ruled by a **Council of Elders** that is the voice of the society to outsiders and the religious and societal rulers. (More2Come…)
 
 ## Topography: 
 The section of mountains that acts as a physical barrier to the Yulan peninsula, currently has only one safe pass through the mountains. Once on the other side, there is a lush and dense forest that covers the entire peninsula, it is hot and humid and abundant with life. 
