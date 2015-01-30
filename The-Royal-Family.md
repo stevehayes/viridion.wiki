@@ -18,3 +18,7 @@ To many Claudette is a mystery, a young beautiful girl who acts and dresses like
 
 Prince Westleigh  
 Age 12 - Prince Westleigh isn’t like typical young boys, being raised under his father as his only son, and during a time when the king had grown cold, Westleigh is a no nonsense child, who looks at play time as a, waste of time, but delights in taking advantage of the staff to use in his pranks and tricks. Defiant and rude, some staff call him a terror, even some family as well. An amazing study, Westleigh has already surpassed his siblings in studies, and is also proficient in fighting skills. These skills just add to his arrogance and stubbornness. If there was the perfect example of a; spoiled, greedy, nasty, defiant, arrogant, cruel child, Westleigh is it.  
+
+Princess Beyonce  
+Age 22 -  
+
