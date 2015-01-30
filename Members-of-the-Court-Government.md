@@ -8,11 +8,11 @@ Breakdown of Power in Parliament
 -Citizen Representatives - 10 per Sector  
 
 Governors by Sector  
-Sector 1: Lowenson, Bart  
-Sector 2: Rosendahl, Elesee  
-Sector 3: Jorildyn, Darrus  
-Sector 4: Ironblood, Binwin  
-Sector 5: Wespic, Leanna  
+Sector 1: Lowenson, Bart (Needs a description)  
+Sector 2: Rosendahl, Elesee (Needs a description)  
+Sector 3:  Wespic, Leanna (Needs a description)  
+Sector 4: Ironblood, Binwin (Needs a description)  
+Sector 5: Jorildyn, Darrus (Needs a description)  
 
 Notable Members of the Court  
 Lord Elmorn(Uncle)  
