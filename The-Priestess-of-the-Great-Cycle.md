@@ -1,0 +1,1 @@
+This page will have descriptions of the structure and beliefs of the Priestess of the Great Cycle, and a breakdown of the Lore of the Great Cycle.
