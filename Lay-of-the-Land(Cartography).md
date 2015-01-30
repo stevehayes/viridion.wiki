@@ -1,1 +1,14 @@
-This page will have rough depictions of the main capital towns and the major world map to date.
+This page will have rough depictions of the main capital towns and the major world map to date.  
+
+Environment: The environment of Viridian consists of a sprawling continent that has yet to be fully mapped or discovered, in the “Known World” there are 5 different sectors or “kingdoms” or “Provinces” the definition and vocabulary varies depending on the sector that one originates from or was raised in. Each sector has a Capital City that houses the Governing Family. There is the continent across the sea, Feyrelle, that has been at political and spiritual odds with Veridian, by ship the trip is 4 months.(More to come if needed)  
+
+Sector 1: The Green Zone, Royal Providence, the Homeland: Sector 1 is the main industrial, agricultural innovation spot, hub of trade and place of Parliament and home to the Royal Family. Consists of Terraria and a 5 mile spread of grasslands bordering the Plains Providence. Outside the west gate of Terraria, the Dunkor River flows south, creating a physical barrier that cuts through the kingdom.  
+Sector 2: The Golden Zone, Plains Providence, the Farmland: Sector 2, Is the closest and one of the largest sectors in Viridian, home to the vast sprawling fields of grain and various farms, this Sector is the source of all food and agriculture. Encompasses the Homeland on all sides and meets with she Scimitar Coast.-(More2Come)  
+
+Sector 3: The Forest Zone, Marsh Providence, the Dead Marshes: Sector 2 is due west of the borders of the Green Zone, consisting of vast forests that lead into marshes, and home of various lakes and interconnected rivers. (More2Come)  
+
+Sector 4: The Mountain Zone, Everwinter Providence, The Northern Wastes: Sector 4 consists of the vast area covering the northern area of the known continent. Considered the largest sector only comparable to the 5th sector, because of its towering mountains, hills, and dark forests. Although this sector is called the “Everwinter Providence” the entire sector is not constantly covered in snow. Only once you begin to enter the higher elevations and forests that border the mountain ranges do you encounter snow. But only miles from Sector 4, does the terrain turn into a more harsh environment where grasslands are sparse and far between and a welcomed luxury.(More2Come)  
+
+- Sector 4: Yulan Peninsula: (More2Come)  
+
+Sector 5: The Desert Zone, Sand Providence, The Great Expanse: Sector 5 is arguably the largest sector in comparison to the other major sectors. South of sector 3, the journey to this zone begins with vast flatlands which lead up to the base of a low lying mountain range that falls into a sprawling desert that seems to have no end. Although this harsh environment seems like it would be unable to support life, there are many outposts and villages that dot the sector, and the sand hold many secrets and a fast amount of animals and creatures that call the desert home. -(More2Come)  
